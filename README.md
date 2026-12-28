@@ -32,8 +32,8 @@ GFare shows your **Rs/km** the moment an Uber request arrives — so you can dec
 
 ## Promo images
 
-![GFare promo](assets/promo1.jpg)
-![GFare promo Sinhala](assets/promo2.jpg)
+![GFare promo](assets/promo1.jpg?v=2)
+![GFare promo](assets/promo2.jpg?v=2)
 
 ## Install
 
