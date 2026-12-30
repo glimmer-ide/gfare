@@ -1,6 +1,10 @@
 # GFare — Uber Fare Calculator Sri Lanka
 
-![GFare](assets/hero.jpg)
+<p align="center">
+  <img src="assets/Screenshot_20261230_184408.jpg" alt="GFare screenshot 1" width="260">
+  <img src="assets/Screenshot_20261230_184421.jpg" alt="GFare screenshot 2" width="260">
+  <img src="assets/Screenshot_20261230_184429.jpg" alt="GFare screenshot 3" width="260">
+</p>
 
 **Free · No ads · Android 7.0+ · Latest: v2.81**
 
@@ -29,11 +33,6 @@ GFare shows your **Rs/km** the moment an Uber request arrives — so you can dec
 4. Green means above your good rate, red means below. Accept or skip — your choice, in one second.
 
 > Note: GFare works with **Uber / Uber Eats only** (not PickMe).
-
-## Promo images
-
-![GFare promo](assets/promo1.jpg?v=2)
-![GFare promo](assets/promo2.jpg?v=2)
 
 ## Install
 
