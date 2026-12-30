@@ -2,7 +2,7 @@
 
 ![GFare](assets/hero.jpg)
 
-**Free · No ads · Android 7.0+ · Latest: v2.80**
+**Free · No ads · Android 7.0+ · Latest: v2.81**
 
 GFare shows your **Rs/km** the moment an Uber request arrives — so you can decide in a second whether a hire is worth it, without doing maths in your head.
 
